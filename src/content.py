@@ -23,7 +23,7 @@ IMG = "/assets/img/"
 IMAGES = {
     "hero": IMG + "hero.webp",            # truck + jetter, NYC skyline
     "og": IMG + "og.jpg",
-    "logo": IMG + "logo.png?v=2",
+    "logo": IMG + "logo-clear.png",
     "favicon": IMG + "favicon-32.png",
     "street_job": IMG + "street-job.webp",
     "basement_rig": IMG + "basement-rig.webp",

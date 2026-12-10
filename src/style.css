@@ -346,3 +346,12 @@ h2{font-weight:700}
 .step .num{border-radius:0}
 .sec-head .eyebrow{color:var(--orange-d)}
 .sec.dark .sec-head .eyebrow{color:var(--orange)}
+
+/* soft dark gray (#191919) in place of black; layout unchanged */
+.sec.dark,.cta-band,.page-hero,footer.site-footer{background:#191919}
+.sec.dark .svc,.sec.dark .svc-cta,.steps-dark .step{background:#222}
+.sec.dark .svc{border-color:#333}
+.hero{background:linear-gradient(100deg,rgba(25,25,25,.9) 0%,rgba(25,25,25,.72) 48%,rgba(25,25,25,.25) 100%),var(--hero) center/cover no-repeat}
+
+@media (max-width:640px){.mobile-call{background:#222}}
+.site-header{background:#000}
